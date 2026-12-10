@@ -3019,7 +3019,6 @@ dimwishlist:item=1872906663&perks=3824105627,124408337,3713579091#notes:PvE [Coo
 dimwishlist:item=3146657388&perks=1840239774,1431678320,3824105627,124408337,1309453587#notes:PvE [Cooling Efficiency] [Backup Mag]
 dimwishlist:item=3146657388&perks=1431678320,3824105627,124408337,1309453587#notes:PvE [Cooling Efficiency] [Backup Mag]
 dimwishlist:item=3146657388&perks=1840239774,3824105627,124408337,1309453587#notes:PvE [Cooling Efficiency] [Backup Mag]
-dimwishlist:item=3146657388&perks=3824105627,124408337,1309453587#notes:PvE [Cooling Efficiency] [Backup Mag]
 dimwishlist:item=1872906663&perks=1840239774,1431678320,3824105627,2922950962,3713579091#notes:PvE Godroll [Cooling Efficiency] [Backup Mag]
 dimwishlist:item=1872906663&perks=1431678320,3824105627,2922950962,3713579091#notes:PvE [Cooling Efficiency] [Backup Mag]
 dimwishlist:item=1872906663&perks=1840239774,3824105627,2922950962,3713579091#notes:PvE [Cooling Efficiency] [Backup Mag]
